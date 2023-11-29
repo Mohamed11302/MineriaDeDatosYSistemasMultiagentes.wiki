@@ -1,6 +1,6 @@
+## Introducción del Proyecto
 
-
-Esta es la wiki oficial del repositorio MineriaDeDatosYSistemasMultiagentes. En ella se encontrará la información relacionada con el proyecto que conllevará el desarrollo de un proceso KDD para la asignatura Minería de Datos. Además, en la asignatura Sistemas Multiagentes desarrollaremos funciones relacionadas con el proceso KDD.
+Esta es la wiki oficial del repositorio MineriaDeDatosYSistemasMultiagentes. En ella se encontrará la información relacionada con el proyecto que conllevará el **desarrollo de un proceso KDD** para la asignatura Minería de Datos. Además, en la asignatura Sistemas Multiagentes desarrollaremos funciones relacionadas con el proceso KDD.
 
 Los vehículos eléctricos han surgido con fuerza en los últimos años, principalmente debido a su colaboración con el medio ambiente. Estos vehículos utilizan una fuente energética que no contamina como la electricidad para cargar sus baterías, al contrario que otros coches de combustión que necesitan diésel o gasolina. 
 
