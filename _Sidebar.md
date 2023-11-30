@@ -10,7 +10,7 @@
 
 ### [Limpieza y transformación](https://github.com/Mohamed11302/MineriaDeDatosYSistemasMultiagentes/wiki/Limpieza-y-transformaci%C3%B3n)
 
-### [Creación Tarjetas de Datos]()
+### [Creación Tarjetas de Datos](https://github.com/Mohamed11302/MineriaDeDatosYSistemasMultiagentes/wiki/Creaci%C3%B3n-Tarjetas-de-Datos)
 
 ### [Conclusiones Hipótesis]()
 
