@@ -8,7 +8,7 @@
 
 ### [Hipotesis y DataSets](https://github.com/Mohamed11302/MineriaDeDatosYSistemasMultiagentes/wiki/Hip%C3%B3tesis-y-DataSets)
 
-### [Limpieza y transformación]()
+### [Limpieza y transformación](https://github.com/Mohamed11302/MineriaDeDatosYSistemasMultiagentes/wiki/Limpieza-y-transformaci%C3%B3n)
 
 ### [Creación Tarjetas de Datos]()
 
