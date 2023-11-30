@@ -1,0 +1,25 @@
+# Home
+
+### [Home](https://github.com/Mohamed11302/MineriaDeDatosYSistemasMultiagentes/wiki)
+
+### [Creación VPS](https://github.com/Mohamed11302/MineriaDeDatosYSistemasMultiagentes/wiki/Creaci%C3%B3n-VPS)
+
+# Minería de Datos
+
+### [Hipotesis y DataSets](https://github.com/Mohamed11302/MineriaDeDatosYSistemasMultiagentes/wiki/Hip%C3%B3tesis-y-DataSets)
+
+### [Limpieza y transformación]()
+
+### [Creación Tarjetas de Datos]()
+
+### [Conclusiones Hipótesis]()
+
+# Sistemas Multiagentes
+
+### [Webscraping](https://github.com/Mohamed11302/MineriaDeDatosYSistemasMultiagentes/wiki/Webscraping)
+
+### [Almacenamiento BBDD]()
+
+### [API]()
+
+### [Página Web]()
