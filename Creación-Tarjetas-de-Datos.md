@@ -42,7 +42,7 @@ Gasolina_[year] | Double | Almacena el valor del precio de la gasolina para un a
 Diesel _[year] | Double | Funciona como las columnas Gasolina_[year], pero en este caso almacenando el coste de Diesel.
 
 
-# Tarjeta Hipótesis 3: *Predicción del número de puntos de carga en base a las ventas de vehículos eléctricos*
+# Tarjeta Hipótesis 3: *Se mantendrá la tendencia de crecimiento del número de puntos de carga para vehículos eléctricos en los próximos años*
 
 Esta hipótesis ha variado ligeramente, para introducir distintos tipos de hipótesis, queremos tratar de crear un modelo que prediga el número de puntos de carga que se instalarán en un país dependiendo de las ventas de vehículos eléctricos el año anterior. 
 
