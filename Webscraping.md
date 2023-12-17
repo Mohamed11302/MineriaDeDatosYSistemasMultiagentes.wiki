@@ -3,7 +3,7 @@ Para ello, se ha desarrollado un programa que extrae automáticamente los datos 
 
 Los datasets y las páginas web que utilizamos están en la siguiente tabla:
 
-| **Dataset ** | **Página Web**|
+| **Dataset** | **Página Web**|
 |-----------|-------|
 | Rendimiento de los vehículos     | [Kaggle](https://www.kaggle.com/datasets/geoffnel/evs-one-electric-vehicle-dataset)
 | Precio gasolina    | [Trading economics](https://tradingeconomics.com/country-list/gasoline-prices?continent=world) 
