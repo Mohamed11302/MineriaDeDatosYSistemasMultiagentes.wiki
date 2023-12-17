@@ -53,11 +53,13 @@ Finalmente, se han agrupado los dos datasets utilizando como nexo las columnas C
 Nombre del Campo | Tipo de Dato | Descripción
 -- | -- | --
 Country | String | Almacenará el nombre de todos los países manejados y que servirá para identificarlos
+Year | Int | Contiene el año de estudio en la fila
 Type_Vehicle | String | Contiene el tipo de vehículo que se ha vendido, puede ser Hybrid o Electric
-year | Int | Contiene el año de estudio en la fila
-Sells | Int | Es el número de ventas de coches
 Fast Charging Point | Int | Es el número de puntos de carga rápidos distribuidos en el país
 Slow Charging Point | Int | Es el número de puntos de carga lenta distribuidos en el país
+Price Electricity | Int | El precio de la electricidad en el país
+Sells_last_year | Int | Es el número de ventas de coches del año anterior
+Sells | Int | Es el número de ventas de coches
 
 # Tarjeta Hipótesis 4: *Se venden más vehículos en países con más PIB per cápita*
 
