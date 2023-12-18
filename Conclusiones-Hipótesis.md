@@ -1,5 +1,6 @@
 # Hipótesis 1
 Para información del proceso consultar [notebook]()
+
 En conclusión ¿Se venden más vehículos eléctricos con respecto mejores sean sus características? A grandes rasgos, podríamos decir que sí, pero para ello primero habría que afinar la hipótesis ¿A qué nos referimos con mejores características? Porque si hablamos de si los compradores buscan cualquier coche que sea lo mejor en todas sus características, la respuesta sería un rotundo no. No obstante, si hacemos una particularización por sector y nos referimos a que los compradores buscan las mejores características que necesiten, entonces podremos decir sin temor a equivocarnos que sí.
 En este análisis de datos hemos podido comprobar que, en su mayoría, los compradores eligen su coche en función de las características que más les interesan. Es cierto que hemos visto también que hay casos en los que la fama y la marca predomina sobre cualquier característica, pero en cualquier caso hablamos de casos concretos y no podríamos decir que esto rompa la con la media de compradores que solo se fijan en las características.
 
