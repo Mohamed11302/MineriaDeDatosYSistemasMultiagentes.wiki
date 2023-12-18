@@ -12,7 +12,7 @@
 
 ### [Creación Tarjetas de Datos](https://github.com/Mohamed11302/MineriaDeDatosYSistemasMultiagentes/wiki/Creaci%C3%B3n-Tarjetas-de-Datos)
 
-### [Conclusiones Hipótesis]()
+### [Conclusiones Hipótesis](https://github.com/Mohamed11302/MineriaDeDatosYSistemasMultiagentes/wiki/Conclusiones-Hip%C3%B3tesis)
 
 # Sistemas Multiagentes
 
