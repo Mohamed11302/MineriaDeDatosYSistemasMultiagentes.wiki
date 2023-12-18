@@ -21,6 +21,7 @@ Como conclusión, podemos añadir que este modelo sería útil en el hipotético
 
 # Hipótesis 3
 Para información del proceso consultar [notebook](https://github.com/Mohamed11302/MineriaDeDatosYSistemasMultiagentes/blob/Conclusiones_Hip%C3%B3tesis/Conclusiones_Hipotesis/H3_notebook.ipynb)
+
 Una vez expuestos los resultados, podemos proceder a un análisis de los resultados. 
 Si midiéramos los resultados por el valor obtenido por el error cuadrático medio, podríamos pensar que lo que hemos hecho da lugar a un modelo que es incapaz de predecir ningún dato.
 Sin embargo, hay que pensar que los valores de las ventas con las que estamos tratando son muy grandes por lo que un valor grande no representa exactamente que el modelo sea poco fiable. Sin embargo, si podemos comparar los modelos entre sí en base a dicho valor. 
